@@ -30,3 +30,11 @@ O AVANTI investiga autorização humana explícita, revisão de decisões, aplic
 Para reproduzir, execute os dois comandos acima na raiz do projeto. A saída dos oito testes originais foi reproduzida no Python 3.13.5 e corresponde ao JSON arquivado. Os testes adicionais registram limitações conhecidas; sua aprovação não significa que essas limitações estejam corrigidas.
 
 A direção conceitual e a responsabilidade decisória são humanas. O uso de IA no desenvolvimento e na revisão deve ser declarado. Esta versão é publicada sob a licença MIT (ver `LICENSE`), por decisão expressa do titular do projeto. Consulte os documentos técnicos antes de qualquer uso.
+
+## Publications / Publicações
+
+Public writing by the project lead on AI, capital and workers' health, in sequence with the research documented here. / Escritos públicos do titular do projeto sobre inteligência artificial, capital e saúde dos trabalhadores, em sequência com a pesquisa aqui documentada.
+
+- **"IA e capital: quem pagará a conta da próxima crise?"** — Flaviano Correia Cardoso, *Jornal GGN*, 2026-12-11. Analysis of the economic contradictions of artificial intelligence, the expansion of fictitious capital and the risks of a new world crisis. / Análise das contradições econômicas da inteligência artificial, da expansão do capital fictício e dos riscos de uma nova crise mundial.
+  https://jornalggn.com.br/artigos/ia-e-capital-quem-pagara-a-conta-da-proxima-crise-por-f-cardoso/
+- Earlier articles in the series were published in *Le Monde Diplomatique Brasil* (2026), on AI, private credit and fictitious capital. / Artigos anteriores da série foram publicados no *Le Monde Diplomatique Brasil* (2026), sobre inteligência artificial, crédito privado e capital fictício.
