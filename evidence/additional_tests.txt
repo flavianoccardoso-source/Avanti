@@ -1,0 +1,15 @@
+test_authorized (test_demo.DemoTests.test_authorized) ... ok
+test_chain_mutation (test_demo.DemoTests.test_chain_mutation) ... ok
+test_known_limit_recomputed_chain_is_accepted (test_demo.DemoTests.test_known_limit_recomputed_chain_is_accepted) ... ok
+test_known_limit_replay_is_accepted (test_demo.DemoTests.test_known_limit_replay_is_accepted) ... ok
+test_known_limit_truncation_is_accepted (test_demo.DemoTests.test_known_limit_truncation_is_accepted) ... ok
+test_missing_approval (test_demo.DemoTests.test_missing_approval) ... ok
+test_out_of_scope (test_demo.DemoTests.test_out_of_scope) ... ok
+test_restricted (test_demo.DemoTests.test_restricted) ... ok
+test_revision (test_demo.DemoTests.test_revision) ... ok
+test_wrong_actor (test_demo.DemoTests.test_wrong_actor) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK
