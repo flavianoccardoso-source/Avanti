@@ -1,0 +1,78 @@
+Independent reproduction log — Sophos (Muse), 2026-12-11 ~03:35 -03
+AVANTI-REPO-001, candidate package AVANTI_public_candidate_v0.1.0.zip
+
+1. RECEIPT AND INTEGRITY
+   - Source: Gmail message 1a263c7c3046b814 (AVANTI-REPO-001, 11/12/2026 03:26 -03),
+     attachment AVANTI_public_candidate_v0.1.0.zip, 9,400 bytes.
+   - ZIP SHA-256 (computed independently before extraction):
+     43e73ab05fa24bf3a0c2975a42ff86b77ca1dae1f59b7416d5b42f4662a6b1ea
+     Matches the hash declared in the email exactly.
+   - Extraction: isolated directory /tmp/avanti-repo-001/avanti_public_candidate.
+   - Manifest SHA256SUMS verified with `sha256sum -c`: 10/10 files OK.
+   - Manifest lists 10 files; it does not list itself (standard).
+
+2. PROVENANCE (comparison with the FOMENTO-002 original package)
+   - audit_demo.py is byte-identical to AVANTI_Mozilla/audit_demo.py from
+     AVANTI_Mozilla_preparacao.zip (diff: no differences; SHA-256
+     f46453c16586e63304c75d882d1e5badc1966845be4d5884b91f31d6eda4bc34).
+   - evidence/original_results.json is byte-identical to the FOMENTO-002
+     test_results.json (diff: no differences).
+   - The archived test_results.json of FOMENTO-002 (8 checks, all true) is
+     therefore the same reference the candidate package reproduces.
+
+3. DEMO REPRODUCTION (isolated extraction, Python 3.12.3)
+   - Command: python3 audit_demo.py
+   - Exit code: 0.
+   - Output: the 8 checks, all true:
+     valid approval, missing approval denied, changed task denied,
+     wrong actor denied, restricted data denied, out-of-scope denied,
+     chain verifies, tampering detected.
+   - Output compared programmatically with evidence/original_results.json:
+     identical (== True).
+   - This is the third independent reproduction of the same 8/8 result:
+     (a) Sofia, Python 3.13.5 (evidence/reproduction.txt);
+     (b) FOMENTO-004 item 1 (8/8 + unittest 10/10);
+     (c) this run, Python 3.12.3.
+
+4. UNIT TESTS (isolated extraction, Python 3.12.3)
+   - Command: python3 -m unittest discover -s tests -v
+   - Result: Ran 10 tests, OK, exit 0 (0.001s).
+   - The 3 known-limitation tests passed as documented: replay is accepted,
+     truncation is accepted, recomputed chain is accepted. Passing means the
+     weakness is demonstrated, not fixed.
+
+5. PUBLIC TREE (~/workspace/your_files/AVANTI-REPO-001/public-tree)
+   - Base files copied verbatim from the candidate package; SHA256SUMS
+     re-verified 10/10 OK after copy.
+   - Additions by this review (all verified): tests/test_reproduction.py
+     (pins demo output to evidence/original_results.json),
+     LICENSE-PROPOSAL-MIT.md (proposal, not a grant),
+     ROADMAP.md (v0.1.0 / v0.2.0 / v0.3.0, proposal),
+     .github/workflows/ci.yml (valid YAML; Python 3.10-3.13 matrix;
+     runs demo + unittest).
+   - Full run in the public tree, Python 3.12.3:
+     demo 8/8 (output == original_results.json); unittest 11/11 OK
+     (10 original + 1 new reproduction-pinning test), exit 0.
+   - Fresh SHA256SUMS regenerated for the final tree; the 10 candidate
+     files keep their original hashes (unchanged).
+
+6. AUDIT (same run)
+   - Imports: stdlib only (hashlib, json, unittest). No network, no
+     subprocess, no file I/O in the Python code, no external dependencies.
+   - No URLs, no e-mail addresses, no CPF-like numbers, no secrets, no
+     tokens in any file (the 11-digit strings found by the scan are SHA-256
+     hashes inside SHA256SUMS). The only personal name is the project lead's
+     public name in README.md (intentional attribution).
+   - No confidential case files, identity documents, credentials, grant
+     applications or private correspondence in the package (confirmed by
+     content inspection of all 11 files).
+
+7. WHAT THIS DOES NOT PROVE
+   - The 8/8 result proves only minimal gate logic on synthetic data.
+     It does not prove production security, absence of vulnerabilities,
+     reduced hallucinations, or an integrated product. The 3 limitation
+     tests document real weaknesses (replay, truncation, recomputation)
+     that remain uncorrected in v0.1.0.
+   - The CI workflow has not been executed on GitHub (no repository exists
+     yet); it was validated only as YAML locally and by running the same
+     commands in this environment.
