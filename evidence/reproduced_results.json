@@ -1,0 +1,10 @@
+{
+  "valid approval": true,
+  "missing approval denied": true,
+  "changed task denied": true,
+  "wrong actor denied": true,
+  "restricted data denied": true,
+  "out-of-scope denied": true,
+  "chain verifies": true,
+  "tampering detected": true
+}
