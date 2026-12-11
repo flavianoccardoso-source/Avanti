@@ -1,6 +1,6 @@
 # AVANTI — Human-Governed AI Audit Infrastructure
 
-**Release candidate 0.1.0 | 2026-12-11 | Not yet publicly released**
+**Release 0.1.0 | 2026-12-11**
 
 Human project lead and conceptual direction: Flaviano Dantas Correia Cardoso (Brazil). AI-assisted research, coding and review: ChatGPT (Sofia) and Muse (Sophos), under human direction. This package preserves the original local synthetic demonstrator and an additional reproduction. It is not an integrated agent platform, a security product, or evidence of reduced catastrophic risk.
 
